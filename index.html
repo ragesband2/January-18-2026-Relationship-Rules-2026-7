@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relationship Rules 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: #fff;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #f39c12;
+            text-shadow: 0 0 10px rgba(243, 156, 18, 0.7);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #e74c3c;
+            font-style: italic;
+        }
+        
+        .rules-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .rules-table th, .rules-table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .rules-table th {
+            background: rgba(231, 76, 60, 0.7);
+            font-size: 1.2rem;
+        }
+        
+        .rules-table tr:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .clickable-text {
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-block;
+            padding: 5px;
+            border-radius: 5px;
+        }
+        
+        .clickable-text:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: scale(1.05);
+        }
+        
+        .picture-container {
+            display: flex;
+            justify-content: space-around;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+        
+        .picture-card {
+            width: 300px;
+            margin: 15px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+            transition: all 2s ease;
+            position: relative;
+        }
+        
+        .picture-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: all 2s ease;
+        }
+        
+        .picture-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+        }
+        
+        .picture-card:hover img {
+            filter: hue-rotate(180deg) saturate(150%);
+        }
+        
+        .picture-card .glow {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0) 70%);
+            opacity: 0;
+            transition: opacity 2s ease;
+        }
+        
+        .picture-card:hover .glow {
+            opacity: 1;
+        }
+        
+        .picture-info {
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .picture-info h3 {
+            color: #f39c12;
+            margin-bottom: 10px;
+        }
+        
+        .voice-controls {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+            gap: 20px;
+        }
+        
+        .voice-btn {
+            padding: 10px 20px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .voice-btn:hover {
+            background: #2980b9;
+            transform: scale(1.05);
+        }
+        
+        .voice-btn.male {
+            background: #2ecc71;
+        }
+        
+        .voice-btn.male:hover {
+            background: #27ae60;
+        }
+        
+        .voice-btn.female {
+            background: #e74c3c;
+        }
+        
+        .voice-btn.female:hover {
+            background: #c0392b;
+        }
+        
+        .note-box {
+            background: rgba(243, 156, 18, 0.2);
+            border-left: 5px solid #f39c12;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        
+        .note-box h3 {
+            color: #f39c12;
+            margin-bottom: 10px;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+        }
+        
+        @media (max-width: 768px) {
+            .picture-card {
+                width: 100%;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Relationship Rules 2026</h1>
+            <p class="subtitle">Polygamy State Of Views</p>
+        </header>
+        
+        <main>
+            <table class="rules-table">
+                <thead>
+                    <tr>
+                        <th>Rule</th>
+                        <th>Explanation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="clickable-text" data-text="Polygamy Rule Of Thirds">Polygamy Rule Of Thirds</span></td>
+                        <td><span class="clickable-text" data-text="Bakit hindi nako papayag sa monogamy at bigamy dahil adultery na ito sa panahon ngayon concubinage na dapat kami kasi tamang tao ito na mahirap hanapin">Bakit hindi nako papayag sa monogamy at bigamy dahil adultery na ito sa panahon ngayon concubinage na dapat kami kasi tamang tao ito na mahirap hanapin</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable-text" data-text="Polygamy Preference">Polygamy Preference</span></td>
+                        <td><span class="clickable-text" data-text="so payag nako sa 1-100 girlfriends POLYGAMY STATE OF VIEWS">so payag nako sa 1-100 girlfriends POLYGAMY STATE OF VIEWS</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable-text" data-text="Legal Wives">Legal Wives</span></td>
+                        <td><span class="clickable-text" data-text="Bakit gusto 1-100 girlfriends legal wives to polygamy para walang boyfriends at hindi ako mapikot baka mag-away kami">Bakit gusto 1-100 girlfriends legal wives to polygamy para walang boyfriends at hindi ako mapikot baka mag-away kami</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable-text" data-text="Monogamy + Bigamy">Monogamy + Bigamy</span></td>
+                        <td><span class="clickable-text" data-text="Hindi kita mahal">Hindi kita mahal</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable-text" data-text="Polygamy + Total Thyroidectomy">Polygamy + Total Thyroidectomy</span></td>
+                        <td><span class="clickable-text" data-text="Forever 1 is to many">Forever 1 is to many</span></td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="note-box">
+                <h3>Mr. Endocrinologist Note:</h3>
+                <p><span class="clickable-text" data-text="Take note: Every 8:00am sharp na lagi iinumin ang levothyroxine and then 10:30am kakain breakfast kasi 60 minutes/ 1 hour pa effective gamot bago kumain">Take note: Every 8:00am sharp na lagi iinumin ang levothyroxine and then 10:30am kakain breakfast kasi 60 minutes/ 1 hour pa effective gamot bago kumain</span></p>
+            </div>
+            
+            <div class="voice-controls">
+                <button class="voice-btn male" id="maleVoice">Lalaking Boses</button>
+                <button class="voice-btn female" id="femaleVoice">Babaeng Boses</button>
+            </div>
+            
+            <div class="picture-container">
+                <div class="picture-card">
+                    <img src="https://picsum.photos/seed/polygamy1/300/200.jpg" alt="Polygamy Concept">
+                    <div class="glow"></div>
+                    <div class="picture-info">
+                        <h3>Polygamy Concept</h3>
+                        <p><span class="clickable-text" data-text="Ang polygamy ay isang konsepto ng relasyon na kung saan ang isang tao ay maaaring magkaroon ng maraming asawa o kasama sa sabay na panahon">Ang polygamy ay isang konsepto ng relasyon na kung saan ang isang tao ay maaaring magkaroon ng maraming asawa o kasama sa sabay na panahon</span></p>
+                    </div>
+                </div>
+                
+                <div class="picture-card">
+                    <img src="https://picsum.photos/seed/relationship2/300/200.jpg" alt="Relationship Rules">
+                    <div class="glow"></div>
+                    <div class="picture-info">
+                        <h3>Relationship Rules</h3>
+                        <p><span class="clickable-text" data-text="Ang mga patakaran sa relasyon ay mahalaga upang matiyak na ang lahat ng partido ay naiintindihan ang kanilang mga responsibilidad at karapatan">Ang mga patakaran sa relasyon ay mahalaga upang matiyak na ang lahat ng partido ay naiintindihan ang kanilang mga responsibilidad at karapatan</span></p>
+                    </div>
+                </div>
+                
+                <div class="picture-card">
+                    <img src="https://picsum.photos/seed/modernlove3/300/200.jpg" alt="Modern Love">
+                    <div class="glow"></div>
+                    <div class="picture-info">
+                        <h3>Modern Love</h3>
+                        <p><span class="clickable-text" data-text="Ang modernong pag-ibig ay nagbabago at nag-aadapt sa mga bagong kaisipan at pananaw tungkol sa relasyon">Ang modernong pag-ibig ay nagbabago at nag-aadapt sa mga mga bagong kaisipan at pananaw tungkol sa relasyon</span></p>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>© 2026 Relationship Rules. All rights reserved.</p>
+        </footer>
+    </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check for browser support
+            if ('speechSynthesis' in window) {
+                const synth = window.speechSynthesis;
+                let currentVoice = null;
+                
+                // Set up voice selection
+                function setupVoice(gender) {
+                    const voices = synth.getVoices();
+                    
+                    // Try to find a Filipino voice
+                    let voice = voices.find(v => v.lang.includes('fil') || v.lang.includes('tl'));
+                    
+                    // If no Filipino voice, find one with the specified gender
+                    if (!voice) {
+                        voice = voices.find(v => {
+                            if (gender === 'male') {
+                                return v.name.toLowerCase().includes('male') || 
+                                       v.name.toLowerCase().includes('man') ||
+                                       v.name.toLowerCase().includes('david') ||
+                                       v.name.toLowerCase().includes('alex');
+                            } else {
+                                return v.name.toLowerCase().includes('female') || 
+                                       v.name.toLowerCase().includes('woman') ||
+                                       v.name.toLowerCase().includes('karen') ||
+                                       v.name.toLowerCase().includes('samantha');
+                            }
+                        });
+                    }
+                    
+                    // If still no voice, use the default
+                    if (!voice) {
+                        voice = voices[0];
+                    }
+                    
+                    currentVoice = voice;
+                    return voice;
+                }
+                
+                // Load voices
+                if (synth.onvoiceschanged !== undefined) {
+                    synth.onvoiceschanged = function() {
+                        setupVoice('male');
+                    };
+                } else {
+                    setupVoice('male');
+                }
+                
+                // Set up voice buttons
+                document.getElementById('maleVoice').addEventListener('click', function() {
+                    currentVoice = setupVoice('male');
+                    speakText("Lalaking boses ang napili. Mag-click sa anumang teksto upang marinig ito.");
+                });
+                
+                document.getElementById('femaleVoice').addEventListener('click', function() {
+                    currentVoice = setupVoice('female');
+                    speakText("Babaeng boses ang napili. Mag-click sa anumang teksto upang marinig ito.");
+                });
+                
+                // Function to speak text
+                function speakText(text) {
+                    if (synth.speaking) {
+                        synth.cancel();
+                    }
+                    
+                    const utterance = new SpeechSynthesisUtterance(text);
+                    utterance.voice = currentVoice;
+                    utterance.rate = 0.9;
+                    utterance.pitch = 1;
+                    utterance.volume = 1;
+                    
+                    synth.speak(utterance);
+                }
+                
+                // Add click event to all clickable texts
+                const clickableTexts = document.querySelectorAll('.clickable-text');
+                clickableTexts.forEach(element => {
+                    element.addEventListener('click', function() {
+                        const text = this.getAttribute('data-text');
+                        speakText(text);
+                    });
+                });
+            } else {
+                console.log('Speech synthesis not supported');
+                alert('Ang iyong browser ay hindi suportado ang text-to-speech feature. Mangyaring gamitin ang isang modernong browser.');
+            }
+        });
+    </script>
+</body>
+</html>
